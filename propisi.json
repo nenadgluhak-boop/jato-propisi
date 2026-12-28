@@ -1,8 +1,78 @@
 {
   "format": "jato-propisi-1",
-  "version": 2,
-  "updated": "2026-10-20",
+  "version": 3,
+  "updated": "2026-12-28",
   "items": [
+    {
+      "id": "pausal-porez-doprinosi-nn142-2026",
+      "added": 3,
+      "date": "2027-01-01",
+      "severity": "deadline",
+      "title": "Paušalisti od 1. 1. 2027.: novi razredi poreza i nova osnovica doprinosa (NN 142/2026)",
+      "summary": "Izmjene objavljene u NN 142/2026 (9. 12. 2026.) od 1. 1. 2027. mijenjaju paušalno oporezivanje samostalne djelatnosti, u koju ulazi i poljoprivreda i šumarstvo (čl. 82. st. 1. i čl. 29. st. 3. Zakona o porezu na dohodak). Razredi su sada u zakonu (novi čl. 82.a), stopa 12 %: do 11.300 € primitaka paušalni dohodak je 1.695 €; do 40.000 € priznaje se 85 % izdataka, od 40.000,01 do 50.000 € 70 % (dohodak 15.000 €), od 50.000,01 do 60.000 € 55 % (27.000 €). Osnovica doprinosa za paušaliste obrta te poljoprivrede i šumarstva je prosječna plaća × 0,40 (primici prethodne godine iz PO-SD do 40.000 €), 0,45 ili 0,50; bez PO-SD-a 0,40. Dohodak i doprinosi za 2026. idu po starim pravilima. Pravilnici se usklađuju u 90 dana: provjerite svoj razred kod Porezne uprave.",
+      "affects": [
+        "tax",
+        "taxyear"
+      ],
+      "sources": [
+        {
+          "title": "NN 142/2026 · Zakon o izmjenama i dopunama Zakona o porezu na dohodak (čl. 13., 14., 19.–21.)",
+          "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2026_12_142_1785.html"
+        },
+        {
+          "title": "NN 142/2026 · Zakon o izmjenama i dopuni Zakona o doprinosima (čl. 5., 9.–11.)",
+          "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/full/2026_12_142_1788.html"
+        },
+        {
+          "title": "NN 115/2016 · Zakon o porezu na dohodak, čl. 29. st. 3. (poljoprivreda i šumarstvo)",
+          "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2016_12_115_2525.html"
+        }
+      ]
+    },
+    {
+      "id": "mikroeracun-izdavanje-2026",
+      "added": 3,
+      "date": "2026-10-21",
+      "severity": "info",
+      "title": "MIKROeRAČUN: besplatno izdavanje i fiskalizacija eRačuna za obveznike izvan PDV-a",
+      "summary": "Porezna uprava objavila je 21. 10. 2026. da besplatna aplikacija MIKROeRAČUN, uz zaprimanje, pregled, odbijanje i pohranu, sada omogućuje i izdavanje eRačuna te fiskalizaciju izdanih eRačuna. Namijenjena je poreznim obveznicima koji nisu upisani u registar obveznika PDV-a i nisu javni naručitelji, a otvara se u sustavu ePorezna, izbornik „Usluge”. Nadogradnja je pripremljena za obvezu izdavanja eRačuna od 1. 1. 2027. (vidi novost o eRačunu). OPG izvan sustava PDV-a koji ima tu obvezu može eRačune izdavati u toj aplikaciji; provjerite pristup ePoreznoj prije prvog računa u siječnju.",
+      "affects": [
+        "fiscal",
+        "salesrec"
+      ],
+      "sources": [
+        {
+          "title": "Porezna uprava · Korisnicima aplikacije MIKROeRAČUN omogućeno besplatno izdavanje eRačuna",
+          "url": "https://porezna-uprava.gov.hr/hr/korisnicima-aplikacije-mikroeracun-omoguceno-besplatno-izdavanje-eracuna/9019"
+        },
+        {
+          "title": "NN 89/2025 · Zakon o fiskalizaciji",
+          "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2025_06_89_1233.html"
+        }
+      ]
+    },
+    {
+      "id": "trzisni-standardi-meso-peradi-nn123-2026",
+      "added": 3,
+      "date": "2026-11-05",
+      "severity": "change",
+      "title": "Novi Pravilnik o tržišnim standardima za meso peradi (NN 123/2026)",
+      "summary": "Pravilnik NN 123/2026 objavljen je 28. 10. 2026., na snazi od osmog dana od objave (5. 11. 2026.) i zamjenjuje Pravilnik NN 63/22. Provodi Delegiranu uredbu (EU) 2026/343 i Provedbenu uredbu (EU) 2026/344. Odnosi se na subjekte koji proizvode, prerađuju ili stavljaju na tržište trupove i dijelove peradi. Na pretpakiranom mesu ili priloženoj etiketi navodi se stanje u kojem se meso prodaje (npr. svježe ili smrznuto), razred A ili B kad se primjenjuje i način hlađenja ako se navodi, na hrvatskom jeziku i latinici. Nepakirano meso i meso pakirano na mjestu prodaje za izravnu prodaju krajnjem potrošaču smije se prodavati ako kupac dobije informacije propisane za nepakiranu hranu. Neobvezni izrazi o načinu uzgoja dopušteni su tek nakon prijave klaonice Ministarstvu.",
+      "affects": [
+        "labels",
+        "slaughter"
+      ],
+      "sources": [
+        {
+          "title": "NN 123/2026 · Pravilnik o tržišnim standardima za meso peradi (čl. 8.–10., 18., 19.)",
+          "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2026_10_123_1477.html"
+        },
+        {
+          "title": "EUR-Lex · Delegirana uredba (EU) 2026/343 o tržišnim standardima za meso peradi",
+          "url": "https://eur-lex.europa.eu/eli/reg_del/2026/343/oj"
+        }
+      ]
+    },
     {
       "id": "zakon-veterinarski-lijekovi-nn69-2026",
       "added": 2,
